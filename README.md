@@ -1,16 +1,33 @@
-## Hi there 👋
+# Good evening, I'm TurbineRodriguez
 
-<!--
-**TurbineRodriguez/TurbineRodriguez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · native Czech, learning Spanish
 
-Here are some ideas to get you started:
+**Toolbox:** JavaScript, TypeScript & Next.js, Rust & WebAssembly, C++ & Python, Go, Dart
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### On my radar
+
+- side projects
+- Python
+
+### Currently
+
+- 📚 Learning PHP and Bash
+- 🔨 Building a home lab setup
+- 📍 Around Chennai India
+
+### A few things about me
+
+- 🔭 Currently building a local-first app
+- 🌱 Learning Dutch and Slovak
+- 📍 Based in Chennai India
+
+### Fun fact
+
+- ⚡ I own more keyboards than desks.
+
+### When I'm not coding
+
+- Enjoys birdwatching
+- Always up for a good book recommendation
+
+_Always happy to talk shop._
